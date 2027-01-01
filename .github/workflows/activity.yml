@@ -1,0 +1,39 @@
+name: Refresh GitHub activity panel
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/activity.yml'
+      - 'scripts/activity.mjs'
+  workflow_dispatch:
+  schedule:
+    - cron: '23 2 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'masked-shinobi/masked-shinobi' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Generate the activity panels
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/activity.mjs
+      - name: Publish updated activity panels
+        run: |
+          git add -- assets/terminal/activity.svg assets/terminal/activity-small.svg
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh GitHub activity panel"
+            git push origin HEAD:main
+          fi

@@ -60,10 +60,12 @@
 ## 📊 GitHub activity
 
 <p align="center">
-<img src="assets/stats.svg" width="100%" alt="GitHub stats"/>
-<img src="https://streak-stats.demolab.com/?user=masked-shinobi&theme=dark&hide_border=true" alt="Contribution streak"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=masked-shinobi&theme=github_dark" width="100%" alt="Profile summary"/>
-<img src="assets/github-snake.svg" width="100%" alt="Snake eating my contributions"/>
+<a href="https://github.com/masked-shinobi?tab=overview#contributions">
+<picture>
+  <source media="(max-width: 760px)" srcset="assets/terminal/activity-small.svg">
+  <img src="assets/terminal/activity.svg" width="100%" alt="GitHub contributions, public repositories, current and longest streaks, weekly activity and daily heatmap for masked-shinobi. Open the GitHub contribution calendar.">
+</picture>
+</a>
 </p>
 
 <a href="mailto:maskedprogrammer.in@gmail.com"><picture><source media="(max-width: 760px)" srcset="assets/terminal/chennai-small.svg"><img src="assets/terminal/chennai.svg" width="100%" alt="Get in touch with Sanjay Baskar at maskedprogrammer.in@gmail.com"></picture></a>
