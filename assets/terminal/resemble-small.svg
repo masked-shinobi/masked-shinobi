@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="318" height="363" viewBox="0 0 318 363" role="img" aria-labelledby="title">
+<title id="title">Resembler · Python · FAISS</title>
+<style>
+@keyframes blink{0%,48%{opacity:1}50%,100%{opacity:.05}}
+@keyframes rise{from{transform:scaleY(.03)}to{transform:scaleY(1)}}
+@keyframes breathe{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes sweep{from{transform:translateY(-120px)}to{transform:translateY(1300px)}}
+@keyframes flow{to{stroke-dashoffset:-64}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.cursor{animation:blink 1.15s steps(1) infinite}
+.bar{transform-box:fill-box;transform-origin:center bottom;animation:rise .72s ease-out backwards}
+.glow{animation:breathe 3.4s ease-in-out infinite}
+.sweep{animation:sweep 9s linear infinite}
+.flow{animation:flow 3s linear infinite}
+.fly{animation:float 5s ease-in-out infinite}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.sweep{display:none}}
+</style>
+<defs>
+<clipPath id="panel"><rect x="1" y="1" width="316" height="361" rx="20"/></clipPath>
+<radialGradient id="glow" cx=".48" cy=".38" r=".77"><stop stop-color="#32264e" stop-opacity=".53"/><stop offset="1" stop-color="#100f1d" stop-opacity="0"/></radialGradient>
+<linearGradient id="band" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#90ffcc" stop-opacity="0"/><stop offset=".94" stop-color="#90ffcc" stop-opacity=".045"/><stop offset="1" stop-color="#90ffcc" stop-opacity="0"/></linearGradient>
+<pattern id="scan" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H5" stroke="#000" stroke-opacity=".12" stroke-width="2"/></pattern>
+<pattern id="pins" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1" fill="#a2ffdd" fill-opacity=".23"/></pattern>
+</defs>
+<g clip-path="url(#panel)" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace"><rect x="0" y="0" width="318" height="363" rx="0" fill="#100f1d" /><rect x="0" y="0" width="318" height="363" rx="0" fill="url(#glow)" />
+<g transform="translate(0 5) scale(0.53)" ><g transform="translate(71 36) scale(1)" ><rect x="0" y="0" width="91" height="115" rx="7" fill="#15172b" stroke="#595275" stroke-width="2"/><rect x="14" y="18" width="34" height="8" rx="1" fill="#ceb1fc" /><rect x="14" y="43" width="56" height="3" rx="1" fill="#797194" /><rect x="14" y="54" width="65" height="3" rx="1" fill="#797194" /><rect x="14" y="65" width="42" height="3" rx="1" fill="#ceb1fc" /><rect x="14" y="76" width="61" height="3" rx="1" fill="#797194" /><rect x="14" y="87" width="52" height="3" rx="1" fill="#797194" /></g>
+<g transform="translate(106 47) scale(1)" ><rect x="0" y="0" width="91" height="115" rx="7" fill="#15172b" stroke="#8974ad" stroke-width="2"/><rect x="14" y="18" width="34" height="8" rx="1" fill="#ceb1fc" /><rect x="14" y="43" width="56" height="3" rx="1" fill="#797194" /><rect x="14" y="54" width="65" height="3" rx="1" fill="#797194" /><rect x="14" y="65" width="42" height="3" rx="1" fill="#ceb1fc" /><rect x="14" y="76" width="61" height="3" rx="1" fill="#797194" /><rect x="14" y="87" width="52" height="3" rx="1" fill="#797194" /></g>
+<g transform="translate(141 58) scale(1)" ><rect x="0" y="0" width="91" height="115" rx="7" fill="#15172b" stroke="#ceb1fc" stroke-width="2"/><rect x="14" y="18" width="34" height="8" rx="1" fill="#ceb1fc" /><rect x="14" y="43" width="56" height="3" rx="1" fill="#797194" /><rect x="14" y="54" width="65" height="3" rx="1" fill="#797194" /><rect x="14" y="65" width="42" height="3" rx="1" fill="#ceb1fc" /><rect x="14" y="76" width="61" height="3" rx="1" fill="#797194" /><rect x="14" y="87" width="52" height="3" rx="1" fill="#797194" /></g>
+<path d="M208 91C268 91 259 104 312 104" fill="none" stroke="#ceb1fc" stroke-width="2.2" opacity=".26"/><path d="M208 91C268 91 259 104 312 104" fill="none" stroke="#ceb1fc" stroke-width="2.9000000000000004" class="flow" stroke-dasharray="5 27" stroke-linecap="round"/><path d="M208 117C268 117 259 104 312 104" fill="none" stroke="#ceb1fc" stroke-width="2.2" opacity=".26"/><path d="M208 117C268 117 259 104 312 104" fill="none" stroke="#ceb1fc" stroke-width="2.9000000000000004" class="flow" stroke-dasharray="5 27" stroke-linecap="round"/><path d="M208 143C268 143 259 104 312 104" fill="none" stroke="#ceb1fc" stroke-width="2.2" opacity=".26"/><path d="M208 143C268 143 259 104 312 104" fill="none" stroke="#ceb1fc" stroke-width="2.9000000000000004" class="flow" stroke-dasharray="5 27" stroke-linecap="round"/><g transform="translate(305 103) scale(1)" ><g class="fly"><rect x="-30" y="-33" width="60" height="60" rx="12" fill="#211f3d" stroke="#ceb1fc" stroke-width="2"/><circle cx="-14" cy="-17" r="3" fill="#ceb1fc" /><circle cx="0" cy="-17" r="3" fill="#ceb1fc" /><circle cx="14" cy="-17" r="3" fill="#ceb1fc" /><circle cx="-14" cy="-3" r="3" fill="#ceb1fc" /><circle cx="0" cy="-3" r="4.4" fill="#edfff7" /><circle cx="14" cy="-3" r="3" fill="#ceb1fc" /><circle cx="-14" cy="11" r="3" fill="#ceb1fc" /><circle cx="0" cy="11" r="3" fill="#ceb1fc" /><circle cx="14" cy="11" r="3" fill="#ceb1fc" /></g></g>
+<path d="M336 103C382 103 372 103 411 103" fill="none" stroke="#ceb1fc" stroke-width="2.5" opacity=".26"/><path d="M336 103C382 103 372 103 411 103" fill="none" stroke="#ceb1fc" stroke-width="3.2" class="flow" stroke-dasharray="5 27" stroke-linecap="round"/><g transform="translate(404 42) scale(1)" ><path d="M0 12Q0 0 12 0H105Q117 0 117 12V99 Q117 111 105 111H40L18 130V111H12 Q0 111 0 99Z" fill="#211c36" stroke="#ceb1fc" stroke-width="2"/><path d="M29 43l-7 17h14V43h-7M54 43l-7 17h14V43h-7" fill="none" stroke="#ceb1fc" stroke-width="5" /><text x="68" y="65" font-size="18" font-weight="700" fill="#edfff7" >[1]</text>
+<rect x="20" y="79" width="75" height="4" rx="1" fill="#ceb1fc" /></g>
+</g>
+<path d="M0 119H318" fill="none" stroke="#39324b" stroke-width="2" /><text x="19" y="165" font-size="33" font-weight="700" fill="#edfff7" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" letter-spacing="-.8">Resembler</text>
+<path d="M275 162 l19 -19 m-18 0 h18v18" fill="none" stroke="#ceb1fc" stroke-width="3" /><text x="20" y="211" font-size="26" font-weight="400" fill="#c6ebd9" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">Find answers in</text>
+<text x="20" y="244" font-size="26" font-weight="400" fill="#c6ebd9" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">papers with source</text>
+<text x="20" y="277" font-size="26" font-weight="400" fill="#c6ebd9" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">citations.</text>
+<text x="20" y="333" font-size="22" font-weight="700" fill="#ceb1fc" >Python · FAISS</text>
+
+</g>
+<rect x="1" y="1" width="316" height="361" rx="20" fill="none" stroke="#39324b" stroke-width="2"/></svg>

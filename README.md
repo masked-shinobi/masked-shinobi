@@ -15,13 +15,39 @@
 <br/><img src="https://komarev.com/ghpvc/?username=masked-shinobi&label=Profile%20views&color=2FBF7F&style=flat" alt="Profile views"/>
 </p>
 
-## 🥷 About me
+## Selected work
 
-- 🎓 Computer Science at **SRM IST**, Chennai, class of 2027
-- 🔬 Image classification research at **King Faisal University**
-- 💻 Web interfaces at **CJ Network and Smartcookie**, Python internship with **Infosys Springboard**
-- 🤖 Used deep reinforcement learning for [LiDAR target following](https://github.com/masked-shinobi/Major_Lidar_Follow/blob/main/lesson20b/REPORT.md): time in target range rose from 12.96% to **51.84%** in Gazebo simulation
-- 🤝 Open to collaborations on creative frontends, cloud platforms and AI products
+<a href="https://github.com/masked-shinobi/Major_Lidar_Follow/blob/main/lesson20b/REPORT.md"><picture><source media="(max-width: 760px)" srcset="assets/terminal/lidar-small.svg"><img src="assets/terminal/lidar.svg" width="100%" alt="LiDAR target following. Open the research report."></picture></a>
+<picture><img src="assets/terminal/result.svg" width="100%" alt="Time in target range rose from 12.96% to 51.84% with deep reinforcement learning, across 30 Gazebo routes."></picture>
+
+<p align="center">
+<a href="https://github.com/masked-shinobi/Major_Lidar_Follow/blob/main/lesson20b/artifacts/core/report/RESULTS.md"><img src="https://img.shields.io/badge/Benchmark_results-04140f?style=for-the-badge" alt="Benchmark results"/></a>
+<a href="https://github.com/masked-shinobi/Major_Lidar_Follow/blob/main/lesson20b/ARCHITECTURE.md"><img src="https://img.shields.io/badge/Controller_design-04140f?style=for-the-badge" alt="Controller design"/></a>
+<a href="https://github.com/masked-shinobi/Major_Lidar_Follow/blob/main/lesson20b/artifacts/core/gazebo/core-dynamic-206203003/H4-101/trace.jsonl"><img src="https://img.shields.io/badge/Recorded_run-04140f?style=for-the-badge" alt="Recorded run"/></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/masked-shinobi/MinorProject_resembler"><picture><source media="(max-width: 760px)" srcset="assets/terminal/resemble-small.svg"><img src="assets/terminal/resemble.svg" width="49%" alt="Resembler research paper search"></picture></a>
+<a href="https://github.com/masked-shinobi/SDN-MINI-PROJECT_SENTINEL"><picture><source media="(max-width: 760px)" srcset="assets/terminal/sentinel-small.svg"><img src="assets/terminal/sentinel.svg" width="49%" alt="SDN Sentinel"></picture></a>
+</p>
+<p align="center">
+<a href="https://github.com/masked-shinobi/SDN-5G-Slicing"><picture><source media="(max-width: 760px)" srcset="assets/terminal/slicing-small.svg"><img src="assets/terminal/slicing.svg" width="49%" alt="5G network slicing"></picture></a>
+<a href="https://github.com/masked-shinobi/shinobi-black-theme"><picture><source media="(max-width: 760px)" srcset="assets/terminal/theme-small.svg"><img src="assets/terminal/theme.svg" width="49%" alt="Shinobi Black VS Code theme"></picture></a>
+</p>
+
+## Experience and more projects
+
+<a href="https://github.com/masked-shinobi/King_Faisal_Research_internship"><picture><img src="assets/terminal/experience.svg" width="100%" alt="Experience: SRM IST Chennai; image classification research at King Faisal University; web interfaces at CJ Network and Smartcookie; Python internship with Infosys Springboard."></picture></a>
+
+<p align="center">
+<a href="https://github.com/masked-shinobi/CAPSTONE-NMS-PROJECT"><picture><img src="assets/terminal/transport.svg" width="32.5%" alt="Transport management"></picture></a>
+<a href="https://github.com/masked-shinobi/AI-RESUME-ANALYSER"><picture><img src="assets/terminal/resumind.svg" width="32.5%" alt="Resumind"></picture></a>
+<a href="https://github.com/masked-shinobi/email-simulator-CN"><picture><img src="assets/terminal/email.svg" width="32.5%" alt="Email flow simulator"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/masked-shinobi?tab=repositories"><img src="https://img.shields.io/badge/All_repositories-04140f?style=for-the-badge" alt="All repositories"/></a>
+</p>
 
 ## ⚔️ Tech stack
 
@@ -30,25 +56,6 @@
 <img src="https://skillicons.dev/icons?i=react,nextjs,threejs,fastapi,spring&theme=dark" alt="React, Next.js, Three.js, FastAPI, Spring"/><br/>
 <img src="https://skillicons.dev/icons?i=docker,linux,git,github,githubactions,vscode&theme=dark" alt="Docker, Linux, Git, GitHub, GitHub Actions, VS Code"/>
 </p>
-
-## 🚀 Featured work
-
-<p align="center">
-<a href="https://github.com/masked-shinobi/AI-RESUME-ANALYSER"><img src="assets/card-01.svg" width="49%" alt="AI Resume Analyzer"/></a>
-<a href="https://github.com/masked-shinobi/MinorProject_resembler"><img src="assets/card-02.svg" width="49%" alt="Resembler"/></a>
-<a href="https://github.com/masked-shinobi/MCQ_test_Maker_website"><img src="assets/card-03.svg" width="49%" alt="MCQ Master"/></a>
-<a href="https://marketplace.visualstudio.com/items?itemName=SanjayBaskar.shinobi-black-theme"><img src="assets/card-04.svg" width="49%" alt="Shinobi Black Theme"/></a>
-<a href="https://github.com/masked-shinobi/devops_webapp_cloud"><img src="assets/card-05.svg" width="49%" alt="DevOps WebApp Cloud"/></a>
-<a href="https://github.com/masked-shinobi/Food-delivery-app-reactnative"><img src="assets/card-06.svg" width="49%" alt="Food Delivery App"/></a>
-<a href="https://github.com/masked-shinobi/Organ-Donation-Platform-BlockChain"><img src="assets/card-07.svg" width="49%" alt="Organ Donation Platform"/></a>
-<a href="https://github.com/masked-shinobi?tab=repositories"><img src="assets/card-more.svg" width="49%" alt="More repositories"/></a>
-</p>
-
-<details>
-<summary><b>More projects</b></summary>
-
-[SDN Sentinel](https://github.com/masked-shinobi/SDN-MINI-PROJECT_SENTINEL) · [5G slicing](https://github.com/masked-shinobi/SDN-5G-Slicing) · [Transport management](https://github.com/masked-shinobi/CAPSTONE-NMS-PROJECT) · [Web Centinel](https://github.com/masked-shinobi/CyberSecurity_Web_Centinel) · [GSAP 3D site](https://github.com/masked-shinobi/GSAP-website-3d) · [Email simulator](https://github.com/masked-shinobi/email-simulator-CN) · [DSA in C++](https://github.com/masked-shinobi/DSA-C-with-gtest) · [Android file manager](https://github.com/masked-shinobi/file-manager-app)
-</details>
 
 ## 📊 GitHub activity
 
@@ -59,4 +66,4 @@
 <img src="assets/github-snake.svg" width="100%" alt="Snake eating my contributions"/>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:04140f,100:2FBF7F&height=120&section=footer" width="100%" alt=""/>
+<a href="mailto:maskedprogrammer.in@gmail.com"><picture><source media="(max-width: 760px)" srcset="assets/terminal/chennai-small.svg"><img src="assets/terminal/chennai.svg" width="100%" alt="Get in touch with Sanjay Baskar at maskedprogrammer.in@gmail.com"></picture></a>
